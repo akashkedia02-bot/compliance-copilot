@@ -1,0 +1,146 @@
+{
+  "compliance_items": [
+    {
+      "id": "AOC4",
+      "applicable_to": ["Private Limited"],
+      "form_name": "AOC-4",
+      "description": "Filing of financial statements with ROC",
+      "due_date_rule": "Within 30 days of AGM",
+      "penalty_note": "₹100/day additional fee, no cap",
+      "authority": "MCA"
+    },
+    {
+      "id": "MGT7",
+      "applicable_to": ["Private Limited"],
+      "form_name": "MGT-7 / MGT-7A",
+      "description": "Annual return filing (MGT-7A for small companies/OPC)",
+      "due_date_rule": "Within 60 days of AGM",
+      "penalty_note": "₹100/day additional fee, no cap",
+      "authority": "MCA"
+    },
+    {
+      "id": "DIR3KYC",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "DIR-3 KYC Web",
+      "description": "Per amendment effective 31 March 2026 (MCA Notification G.S.R. 943(E)), routine KYC for DIN holders shifted from annual to once every 3 consecutive financial years, filed via the unified DIR-3 KYC Web form (old e-form + web-form merged). Any change in mobile, email, or residential address still requires an update filing within 30 days regardless of the 3-year cycle — this event-based filing does not reset the cycle.",
+      "due_date_rule": "30th June of the year following every 3rd consecutive FY (e.g. if compliant through FY2025-26, next due 30 June 2028). Event-based updates: within 30 days of any detail change.",
+      "penalty_note": "₹5,000 flat penalty + DIN deactivation if missed; deactivated DIN blocks other filings like AOC-4/MGT-7",
+      "authority": "MCA"
+    },
+    {
+      "id": "DPT3",
+      "applicable_to": ["Private Limited"],
+      "form_name": "DPT-3",
+      "description": "Return of deposits / outstanding loans not considered deposits",
+      "due_date_rule": "30th June every year",
+      "penalty_note": "Fine on company + officers in default",
+      "authority": "MCA"
+    },
+    {
+      "id": "BOARDMEET",
+      "applicable_to": ["Private Limited"],
+      "form_name": "Board Meetings",
+      "description": "Minimum 4 board meetings/year for regular Pvt Ltd (gap ≤120 days); small companies/OPC/dormant companies require only 2 board meetings per year (one per half-year, gap ≥90 days) per amendment",
+      "due_date_rule": "Quarterly (regular) / Half-yearly (small company), ongoing",
+      "penalty_note": "₹25,000 per officer in default (small co. cap lower)",
+      "authority": "MCA"
+    },
+    {
+      "id": "STATREG",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "Statutory Registers",
+      "description": "Maintenance of registers of members, directors, charges etc.",
+      "due_date_rule": "Ongoing / updated continuously",
+      "penalty_note": "Fine on company + officers in default",
+      "authority": "MCA"
+    },
+    {
+      "id": "AGM",
+      "applicable_to": ["Private Limited"],
+      "form_name": "Annual General Meeting",
+      "description": "AGM to be held within statutory timeline. Not applicable to newly incorporated companies in their first year — first AGM has a separate, longer timeline",
+      "due_date_rule": "Within 6 months of FY end (existing companies only); first AGM: within 9 months of first FY end",
+      "penalty_note": "₹1,00,000 + ₹5,000/day continuing default",
+      "authority": "MCA"
+    },
+    {
+      "id": "LLPFORM8",
+      "applicable_to": ["LLP"],
+      "form_name": "LLP Form 8",
+      "description": "Statement of Account & Solvency",
+      "due_date_rule": "30th October every year",
+      "penalty_note": "₹100/day additional fee, no cap",
+      "authority": "MCA"
+    },
+    {
+      "id": "LLPFORM11",
+      "applicable_to": ["LLP"],
+      "form_name": "LLP Form 11",
+      "description": "Annual Return of LLP",
+      "due_date_rule": "30th May every year",
+      "penalty_note": "₹100/day additional fee, no cap",
+      "authority": "MCA"
+    },
+    {
+      "id": "ITR",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "Income Tax Return",
+      "description": "Annual ITR filing",
+      "due_date_rule": "31st October (if audit applicable), else 31st July",
+      "penalty_note": "Late fee under Sec 234F + interest",
+      "authority": "Income Tax Dept"
+    },
+    {
+      "id": "TDSRET",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "TDS Returns (24Q/26Q)",
+      "description": "Quarterly TDS return filing, if TDS applicable",
+      "due_date_rule": "31 Jul / 31 Oct / 31 Jan / 31 May (quarterly)",
+      "penalty_note": "₹200/day late filing fee under Sec 234E",
+      "authority": "Income Tax Dept"
+    },
+    {
+      "id": "GSTR1",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "GSTR-1",
+      "description": "Outward supply return, if GST registered. Monthly filers: standard due date. QRMP (quarterly) scheme filers: different cycle, with IFF (Invoice Furnishing Facility) optional in months 1–2 of the quarter",
+      "due_date_rule": "11th of following month (monthly) / 13th of month after quarter end (QRMP quarterly filers)",
+      "penalty_note": "₹50/day late fee (₹20/day for nil)",
+      "authority": "GST"
+    },
+    {
+      "id": "GSTR3B",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "GSTR-3B",
+      "description": "Monthly/quarterly summary return + tax payment, if GST registered. QRMP scheme filers pay tax monthly via PMT-06 but file GSTR-3B only quarterly",
+      "due_date_rule": "20th of following month (monthly) / 22nd or 24th of month after quarter end depending on state (QRMP quarterly filers)",
+      "penalty_note": "₹50/day late fee + interest on tax due",
+      "authority": "GST"
+    },
+    {
+      "id": "PTAX",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "Professional Tax Returns",
+      "description": "State-specific, applicable if employees on payroll",
+      "due_date_rule": "Varies by state (e.g. Maharashtra: monthly/annual)",
+      "penalty_note": "State-specific penalty",
+      "authority": "State Govt"
+    },
+    {
+      "id": "PFESI",
+      "applicable_to": ["Private Limited", "LLP"],
+      "form_name": "PF/ESI Returns",
+      "description": "Monthly returns if employee count crosses threshold",
+      "due_date_rule": "15th of following month",
+      "penalty_note": "Interest + damages under EPF Act",
+      "authority": "Labour Dept"
+    }
+  ],
+  "small_company_thresholds": {
+    "fy_2021_22_onward": {
+      "paid_up_capital_max": 40000000,
+      "turnover_max": 400000000,
+      "note": "Both conditions must be satisfied. Paid-up capital ≤ ₹4cr AND turnover ≤ ₹40cr → small company. Exceeding either → 'Other than small company' in AOC-4/MGT-7."
+    }
+  }
+}
